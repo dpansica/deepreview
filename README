@@ -1,0 +1,92 @@
+# DeepReview: Code the Team Way
+
+> AI-powered code review aligned with your team’s style.
+
+## 🚀 What is DeepReview?
+
+**DeepReview** is an AI-assisted tool that helps developers write code **the way their team expects it**, *before* submitting a Merge Request.
+
+Instead of enforcing generic linting rules, DeepReview **learns from your team’s past code reviews** and identifies patterns, conventions, and implicit style decisions that reviewers usually care about.
+
+The goal is simple:
+
+> Fewer review comments.
+> Faster approvals.
+> Happier teams.
+
+---
+
+## 🧩 How it works
+
+1. **Learn from history**
+   - Reads past Merge Requests and review comments
+   - Extracts semantic representations (embeddings) of reviewed code
+
+2. **Understand new code**
+   - Converts new code into embeddings using **CodeBERT**
+   - Compares it against previously reviewed code
+
+3. **Detect mismatches**
+   - Finds similar code that triggered review comments
+   - Flags potential style or structural inconsistencies
+
+4. **Assist before review**
+   - Gives feedback *before* humans step in
+   - Helps developers align with the team’s coding DNA
+
+---
+
+## 🧠 Key Concepts
+
+- **Code Embeddings** – semantic vector representation of code
+- **Cosine Similarity** – measures how similar two code snippets are
+- **Style Inference** – learns implicit team conventions, not hard rules
+- **ONNX Runtime** – fast, local inference in Java
+- **No Cloud Required** – everything runs locally
+
+---
+
+## 🛠 Tech Stack
+
+- **Java 17**
+- **ONNX Runtime**
+- **CodeBERT (ONNX)**
+- **HuggingFace Tokenizers**
+- **Maven**
+- **GitLab integration (planned)**
+
+---
+
+## 🎯 Why DeepReview?
+
+Traditional tools ask:
+
+> “Is this code correct?”
+
+DeepReview asks:
+
+> **“Is this how *we* usually write code?”**
+
+---
+
+## 🗺 Roadmap
+
+- GitLab Bot integration
+- Pre-commit / pre-MR checks
+- Comment suggestion based on past reviews
+- Team-level style profiling
+- Embedding database & clustering
+
+---
+
+## ⚠️ Disclaimer
+
+DeepReview does **not replace human reviewers**.
+It helps developers arrive at the review **already aligned** with team expectations.
+
+---
+
+## ❤️ Philosophy
+
+> Code quality is cultural.
+> DeepReview learns the culture.
